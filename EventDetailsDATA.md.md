@@ -272,3 +272,107 @@ DATA
   }
 }
 ```
+
+QUERY
+
+```
+query FTVAEventDetail($slug: [String!]) {
+  ftvaEvent: entry(section: "ftvaEvent", slug: $slug) {
+    id
+    typeHandle
+    slug
+    uri
+    imageCarousel {
+      ... on imageCarousel_imageCarousel_BlockType {
+        image {
+          ...Image
+        }
+        creditText
+      }
+    }
+    title: eventTitle
+    ftvaEventIntroduction
+    eventDescription
+    ftvaEventFilters {
+      title
+      uri
+    }
+    guestSpeaker
+    acknowledements: richText
+    startDateWithTime
+    startDate: startDateWithTime @formatDateTime(format: "Y-m-d", timezone: "America/Los_Angeles")
+    startTime: startDateWithTime @formatDateTime(format: "TH:i:s", timezone: "America/Los_Angeles")
+    location {
+      title
+      campusMapId
+      publicUrl
+      address
+    }
+    ftvaTicketInformation {
+      id
+      title
+      uri
+    }
+    ftvaEventRegistration {
+      ... on ftvaEventRegistration_eventRegistration_BlockType {
+        registrationText
+        registrationUrlLink
+      }
+    }
+    ftvaEventScreeningDetails {
+      typeHandle
+      ... on ftvaEventScreeningDetails_screeningDetails_BlockType {
+        title: screeningTitle
+        alternateTitle
+        languageTranslated
+        year
+        country
+        languageInfo
+        runtime
+        tagLabels: screeningTags {
+          title
+        }
+        text: descriptionOfScreening
+        trailer
+        image {
+          ... on mediaAndDocuments_Asset {
+            ...Image
+          }
+        }
+      }
+    }
+  }
+  ftvaEventSeries: entries(
+    section: "ftvaEventSeries"
+    orderBy: "postDate"
+    relatedToEntries: {section: "ftvaEvent", slug: $slug}
+  ) {
+    ... on ftvaEventSeries_eventSeries_Entry {
+      ftvaEvent {
+        ... on ftvaEvent_ftvaEvent_Entry {
+          id
+          title: eventTitle
+          uri
+          startDateWithTime
+          startDate: startDateWithTime @formatDateTime(format: "Y-m-d", timezone: "America/Los_Angeles")
+          startTime: startDateWithTime @formatDateTime(format: "TH:i:s", timezone: "America/Los_Angeles")
+          ftvaImage {
+            ...Image
+          }
+        }
+      }
+    }
+  }
+}
+
+fragment Image on AssetInterface {
+  id
+  src: url(transform: "fullscreen")
+  height(transform: "fullscreen")
+  width(transform: "fullscreen")
+  srcset(sizes: ["375", "960", "1280", "1920", "2560"])
+  alt: altText
+  focalPoint
+}
+
+```
