@@ -1,1 +1,2 @@
 src/documentation/TwoColLayoutWSticky.svg
+https://github.com/UCLALibrary/ucla-library-website-components/pull/614/files#diff-fbe04577185b41252fdc4335e56f8bb7b32d71341ac27daff3a74150cb0b9db2
