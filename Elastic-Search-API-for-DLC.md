@@ -10,8 +10,18 @@ Relevant data should be in the _source element of each document,  Everything sh
 Test Data
 
 Motion Pictures Stills
-[2:29 PM]https://digital.library.ucla.edu/catalog/ark:/21198/zz0015w23z
-digital.library.ucla.edu[Motion Picture Stills, 1903- - UCLA Library Digital Collections](https://digital.library.ucla.edu/catalog/ark:/21198/zz0015w23z)Motion Picture Stills, 1903- - UCLA Library Digital Collections[2:30 PM]Also, this might be a good one too, since it is from MEAP, and we want to make sure we attend to their collections: https://digital.library.ucla.edu/catalog/ark:/21198/z1s19vm6
-digital.library.ucla.edu[Albanian Photographic and Graphic Art Collection - UCLA Library Digital Collections](https://digital.library.ucla.edu/catalog/ark:/21198/z1s19vm6)Albanian Photographic and Graphic Art Collection - UCLA Library Digital Collections[2:30 PM]Here’s a rich audio collection from MEAP: https://digital.library.ucla.edu/catalog/ark:/21198/z1j44g9k
-digital.library.ucla.edu[The Ricardo Montejano Collection - UCLA Library Digital Collections](https://digital.library.ucla.edu/catalog/ark:/21198/z1j44g9k)The Ricardo Montejano Collection - UCLA Library Digital Collections[2:31 PM]And here’s a rich audio collection from non-MEAP: https://digital.library.ucla.edu/catalog/ark:/21198/zz002gcntd
-digital.library.ucla.edu[Bake/Jairazbhoy Digital Archive of South Asian Traditional Music and Arts - UCLA Library Digital Collections](https://digital.library.ucla.edu/catalog/ark:/21198/zz002gcntd)Bake/Jairazbhoy Digital Archive of South Asian Traditional Music and Arts - UCLA Library Digital Collections[2:32 PM]Here’s a video collection with rich metadata: https://digital.library.ucla.edu/catalog/ark:/21198/z1wq1vx1digital.library.ucla.edu[Tom Reed Collection - UCLA Library Digital Collections](https://digital.library.ucla.edu/catalog/ark:/21198/z1wq1vx1)Tom Reed Collection - UCLA Library Digital Collections
+https://digital.library.ucla.edu/catalog/ark:/21198/zz0015w23z
+
+Also, this might be a good one too, since it is from MEAP, and we want to make sure we attend to their collections: https://digital.library.ucla.edu/catalog/ark:/21198/z1s19vm6
+Albanian Photographic and Graphic Art Collection
+
+Here’s a rich audio collection from MEAP: 
+https://digital.library.ucla.edu/catalog/ark:/21198/z1j44g9k
+The Ricardo Montejano Collection 
+
+And here’s a rich audio collection from non-MEAP: 
+Bake/Jairazbhoy Digital Archive of South Asian Traditional Music and Arts 
+
+Here’s a video collection with rich metadata: 
+https://digital.library.ucla.edu/catalog/ark:/21198/z1wq1vx1digital.library.ucla.edu
+Tom Reed Collection - UCLA Library Digital Collections
