@@ -40,20 +40,46 @@ The system shall always apply the following filters to all searches:
 
 These filters are mandatory and must be included in every query.
 
+### Fielded (Dropdown) Search
+The Home Page and Search Results Page have a dropdown field along with the search box.
+#### Requirement
 
-#### Facet fields used under Filters:
-1. combined_subject_ssim -> `Subject`
-2. human_readable_resource_type_sim -> `Resource Type`
-3. genre_sim -> `Genre`
-4. named_subject_sim -> `Names`
-5. location_sim -> `Location`
-6. human_readable_language_sim -> Language
-7. member_of_collections_ssim -> Collection
-8. repository_sim -> Repository
-9. program_sim -> Program
+The search bar shall include a dropdown allowing search against specific fields:
 
-Default Search requirement:
-1. 
+| Dropdown Label | Elasticsearch Fields |
+|---------------|----------------------|
+| All Fields | * |
+| Title | `title_tesim` |
+| Subject | `subject_tesim`, `subject_topic_tesim`, `subject_geographic_tesim`, `subject_temporal_tesim` |
+
+#### Behavior
+
+- When a field is selected, search must be restricted to those fields only.
+- AND operator behavior must be applied.
+
+### Facet fields navigation:
+#### Faceting Requirement
+
+The system shall support faceting for the following fields:
+
+| Label | Field |
+|-------|-------|
+| Subject | `combined_subject_ssim` |
+| Resource Type | `human_readable_resource_type_sim` |
+| Genre | `genre_sim` |
+| Named Subject | `named_subject_sim` |
+| Location | `location_sim` |
+| Year | `year_isim` |
+| Language | `human_readable_language_sim` |
+| Collection | `member_of_collections_ssim` |
+| Repository | `repository_sim` |
+| Program | `program_sim` |
+
+#### Behavior
+
+- Facets shall display term counts.
+- Multiple selections per facet must be supported.
+- Selected facet values shall filter search results.
 
 
 Relevant data should be in the _source element of each document,  Everything should have values within _source for id (an identifier within the source system), source (our name for the source system), and url (link to the original resource).  Most will have at least titles (a list, since some documents have multiple values).  There often will be names, subjects, descriptions, keywords (all lists).  Some sources / documents will have other fields, where we chose to include them.
