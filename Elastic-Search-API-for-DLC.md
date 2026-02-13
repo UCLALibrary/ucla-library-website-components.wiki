@@ -81,6 +81,14 @@ The system shall support faceting for the following fields:
 - Multiple selections per facet must be supported.
 - Selected facet values shall filter search results.
 
+The system shall support:
+
+- Numeric year filtering
+- range aggregation for UI
+- Two manual input fields:
+  - lte Year
+  - gte Year
+
 
 Relevant data should be in the _source element of each document,  Everything should have values within _source for id (an identifier within the source system), source (our name for the source system), and url (link to the original resource).  Most will have at least titles (a list, since some documents have multiple values).  There often will be names, subjects, descriptions, keywords (all lists).  Some sources / documents will have other fields, where we chose to include them.
 
