@@ -130,7 +130,98 @@ For index (search results page), display:
 
 <p>Relevant data should be in the _source element of each document,  Everything should have values within _source for id (an identifier within the source system), source (our name for the source system), and url (link to the original resource).  Most will have at least titles (a list, since some documents have multiple values).  There often will be names, subjects, descriptions, keywords (all lists).  Some sources / documents will have other fields, where we chose to include them.</p>
 
+## Collection Detail Page
+### Query Requirement
+If document has:
+```
+has_model_ssim == "Collection"
+```
+The document is queried on `ark_ssi` field to return all the metadata fields.
+`ark_ssi` is slug in the url
 
+### About this collection
+Use `summary_tesim` field to get the text for this section
+
+### Metadata Display grouping
+
+#### Collection Overview
+| Field | Label |
+|-------|-------|
+| `content_disclaimer_ssm` | Content Disclaimer |
+| `alternative_title_tesim` | Alternative Title |
+| `photographer_tesim` | Photographer |
+| `date_created_tesim` | Date Created |
+| `program_tesim` | Program |
+
+#### Find This Collection
+| Field | Label |
+|-------|-------|
+| `repository_tesim` | Repository |
+| `local_identifier_ssim` | Local identifier |
+| `oclc_ssi` | OCLC Number |
+| `ark_ssi` | ARK |
+| `opac_url_ssi` | Opac url |
+| `archival_collection_tesi` | Archival Collection |
+
+#### Access Condition
+| Field | Label |
+|-------|-------|
+| `human_readable_rights_statement_tesim` | Rights statement |
+| `local_rights_statement_ssm` | Local Rights statement |
+| `services_contact_ssm` | Rights Contact |
+| `rights_holder_tesim` | Rights Holder |
+| `rights_country_tesim` | Rights (country of creation) |
+| `license_tesim` | License |
+| `funding_note_tesim` | Funding Note |
+
+#### Notes
+| Field | Label |
+|-------|-------|
+| `description_tesim` | Description |
+| `provenance_tesim` | Provenance |
+| `contents_note_tesim` | Contents note |
+| `colophon_tesim` | Colophon |
+| `related_to_ssm` | Related items |
+
+#### Physical Description
+| Field | Label |
+|-------|-------|
+| `extent_tesim` | Extent |
+| `dimensions_tesim` | Dimensions |
+| `format_tesim` | Format |
+| `format_book_tesim` | Format |
+| `support_tesim` | Support |
+| `medium_tesim` | Medium |
+| `page_layout_ssim` | Page layout |
+| `binding_note_ssi` | Binding note |
+| `condition_note_ssi` | Condition note |
+| `collation_tesim` | Collation |
+| `foliation_tesim` | Foliation |
+| `illustrations_note_tesim` | Illustrations note |
+| `form_ssi` | Form |
+
+#### Keywords
+| Field | Label |
+|-------|-------|
+| `genre_tesim` | Genre |
+| `subject_tesim` | Subject |
+| `subject_topic_tesim` | Subject topic |
+| `named_subject_tesim` | Named Subject |
+| `subject_geographic_tesim` | Subject geographic |
+| `subject_temporal_tesim` | Subject temporal |
+| `location_tesim` | Location |
+| `latitude_tesim` | Latitude |
+| `longitude_tesim` | Longitude |
+| `human_readable_resource_type_tesim` | Resource Type |
+| `features_tesim` | Features |
+
+
+The system must:
+
+- Display collection record
+- Compute count of member items in that collection
+
+## Item Detail Page
 
 ## Test Data
 
