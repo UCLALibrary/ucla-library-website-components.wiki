@@ -130,21 +130,31 @@ For index (search results page), display:
 
 <p>Relevant data should be in the _source element of each document,  Everything should have values within _source for id (an identifier within the source system), source (our name for the source system), and url (link to the original resource).  Most will have at least titles (a list, since some documents have multiple values).  There often will be names, subjects, descriptions, keywords (all lists).  Some sources / documents will have other fields, where we chose to include them.</p>
 
-Test Data
 
-Motion Pictures Stills
-https://digital.library.ucla.edu/catalog/ark:/21198/zz0015w23z
 
-Also, this might be a good one too, since it is from MEAP, and we want to make sure we attend to their collections: https://digital.library.ucla.edu/catalog/ark:/21198/z1s19vm6
-Albanian Photographic and Graphic Art Collection
+## Test Data
 
-Here’s a rich audio collection from MEAP: 
-https://digital.library.ucla.edu/catalog/ark:/21198/z1j44g9k
-The Ricardo Montejano Collection 
+**Motion Pictures Stills**
 
-And here’s a rich audio collection from non-MEAP: 
-Bake/Jairazbhoy Digital Archive of South Asian Traditional Music and Arts 
+* https://digital.library.ucla.edu/catalog/ark:/21198/zz0015w23z
 
-Here’s a video collection with rich metadata: 
-https://digital.library.ucla.edu/catalog/ark:/21198/z1wq1vx1digital.library.ucla.edu
-Tom Reed Collection - UCLA Library Digital Collections
+* Also, this might be a good one too, since it is from **MEAP**, and we want to make sure we attend to their collections: 
+* https://digital.library.ucla.edu/catalog/ark:/21198/z1s19vm6
+
+* _Albanian Photographic and Graphic Art Collection_
+
+Here’s a rich **audio collection** from MEAP: 
+
+* https://digital.library.ucla.edu/catalog/ark:/21198/z1j44g9k
+
+* _The Ricardo Montejano Collection_
+
+* And here’s a rich **audio collection** from non-MEAP: 
+
+* _Bake/Jairazbhoy Digital Archive of South Asian Traditional Music and Arts_
+
+Here’s a **video collection** with rich metadata: 
+
+* https://digital.library.ucla.edu/catalog/ark:/21198/z1wq1vx1digital.library.ucla.edu
+
+* _Tom Reed Collection - UCLA Library Digital Collections_
