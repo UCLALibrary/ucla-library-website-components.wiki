@@ -89,8 +89,46 @@ The system shall support:
   - lte Year
   - gte Year
 
+### Sorting
 
-Relevant data should be in the _source element of each document,  Everything should have values within _source for id (an identifier within the source system), source (our name for the source system), and url (link to the original resource).  Most will have at least titles (a list, since some documents have multiple values).  There often will be names, subjects, descriptions, keywords (all lists).  Some sources / documents will have other fields, where we chose to include them.
+The system shall support the following sort options:
+
+| Label | Field | Direction |
+|-------|-------|-----------|
+| Relevance | `_score` | desc |
+| Title (A–Z) | `title_alpha_numeric_ssort` | asc |
+| Title (Z–A) | `title_alpha_numeric_ssort` | desc |
+| Date (newest) | `date_dtsort` | desc |
+| Date (oldest) | `date_dtsort` | asc |
+
+**Default sort:**
+
+Relevance (score desc)
+
+### Pagination
+
+Default results per page: 10
+
+Must support:
+
+- Page navigation
+- Configurable page size
+
+Use Elasticsearch `from` and `size`.
+
+### Result Display Requirements
+
+For index (search results page), display:
+
+- Title (`title_tesim`)
+- Thumbnail (`thumbnail_url_ss`)
+- Description (truncated)(`description_tesim`)
+- Date Created (`date_created_tesim`)
+- Extent (`extent_tesim`)
+- Photographer (`photographer_tesim`) (linked to facet search query)
+- Collection (`member_of_collections_ssim`) (linked to collection page)
+
+<p>Relevant data should be in the _source element of each document,  Everything should have values within _source for id (an identifier within the source system), source (our name for the source system), and url (link to the original resource).  Most will have at least titles (a list, since some documents have multiple values).  There often will be names, subjects, descriptions, keywords (all lists).  Some sources / documents will have other fields, where we chose to include them.</p>
 
 Test Data
 
