@@ -112,3 +112,17 @@
 | Focus indicators are visible | ☐ Pass ☐ Fail | |
 | All interactive elements are keyboard accessible | ☐ Pass ☐ Fail | |
 | Site is fully usable without a mouse | ☐ Pass ☐ Fail | |
+
+
+### Page Title
+
+Good Example: Title with Search Text
+The title includes the text of the search.
+```
+<title>"Warranty" - Search Results</title>
+```
+Bad Example: Generic Title
+The title does not include the text of the search.
+```
+<title>Search Results</title>
+```
