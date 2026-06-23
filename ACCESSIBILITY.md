@@ -151,15 +151,16 @@ When creating enhanced visual focus indicators, consider all of the following:
 + links — a:focus {...}
 + buttons — button:focus {...}
 + inputs — note that a single style may be sufficient for all inputs, depending on the design (e.g. input:focus {...}, but the styles can also be specified for individual inputs:
-+ text inputs — input[type=text]:focus {...}
-+ image inputs — input[type=image]:focus {...}
-+ submit buttons — input[type=submit]:focus {...}
-+ radio buttons — input[type=radio]:focus {...}
-All other input types
+    + text inputs — input[type=text]:focus {...}
+    + image inputs — input[type=image]:focus {...}
+    + submit buttons — input[type=submit]:focus {...}
+    + radio buttons — input[type=radio]:focus {...}
+    + All other input types
 + checkboxes — input[type=checkbox]:focus {...}
 + drop-down selection inputs — select:focus {...}
 + textarea fields — textarea:focus {...}
-ARIA controls:
+
+#### ARIA controls:
 + ARIA links — [role=link]:focus {...}
 + ARIA buttons — [role=button]:focus {...}
 + ARIA inputs — [role=radio], [role=checkbox], etc.
