@@ -172,3 +172,5 @@ Although not typically required for minimum compliance with guidelines, users wi
 
 ---
 
+## Summary and Checklist
+https://dequeuniversity.com/class/semantic-structure-wcag-2.2/summary
