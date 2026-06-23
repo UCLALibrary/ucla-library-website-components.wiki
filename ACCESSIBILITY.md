@@ -1,3 +1,59 @@
+## Quick checklist for your library
+* ✅ No fixed <h*> in reusable components
+* ✅ Use as or level props
+* ✅ Styling is independent of semantic tag
+* ✅ Offer slot-based escape hatches
+* ✅ Document accessibility responsibility
+
+### “unstyled” or “headless” variants for maximum flexibility
+```js
+<template>
+  <div class="card">
+    <slot name="title" />
+    <slot />
+  </div>
+</template>
+```
+
+### Usage
+```js
+<Card>
+  <template #title>
+    <h3>Accessible Title</h3>
+  </template>
+</Card>
+```
+
+---
+
+### A semantic “as” prop
+```vue
+<script setup>
+defineProps({
+  title: String,
+  as: {
+    type: String,
+    default: 'h2'
+  }
+})
+</script>
+
+<template>
+  <component :is="as" class="card-title">
+    {{ title }}
+  </component>
+</template>
+
+### Usage
+```vue
+<Card title="Section" as="h3" />
+```
+
+---
+---
+
+## Rules for Links
+
 ## 🔗 Accessible Links — PR Review Checklist
 
 ### ✅ Semantics & Structure
@@ -83,3 +139,6 @@
 
 **Reviewer Note:**  
 If any item fails, request changes before approval—link accessibility directly impacts navigation, usability, and WCAG compliance.
+
+---
+
