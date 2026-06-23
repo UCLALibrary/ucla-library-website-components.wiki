@@ -146,7 +146,7 @@ If any item fails, request changes before approval—link accessibility directly
 
 Although not typically required for minimum compliance with guidelines, users with low vision can benefit greatly from enhanced visual focus indicators on links, buttons, form elements, and other focusable items. Enhancements can include a different background color, different font color, outline, or border.
 
-When creating enhanced visual focus indicators, consider all of the following:
+### When creating enhanced visual focus indicators, consider all of the following:
 
 + links — a:focus {...}
 + buttons — button:focus {...}
@@ -161,6 +161,7 @@ When creating enhanced visual focus indicators, consider all of the following:
 + textarea fields — textarea:focus {...}
 
 #### ARIA controls:
+
 + ARIA links — [role=link]:focus {...}
 + ARIA buttons — [role=button]:focus {...}
 + ARIA inputs — [role=radio], [role=checkbox], etc.
