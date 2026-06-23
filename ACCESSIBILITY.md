@@ -143,6 +143,7 @@ If any item fails, request changes before approval—link accessibility directly
 ---
 
 ## Focusable elements SHOULD have enhanced visual focus indicator styles.
+https://dequeuniversity.com/class/semantic-structure-wcag-2.2/links/visual-focus-indicator
 
 Although not typically required for minimum compliance with guidelines, users with low vision can benefit greatly from enhanced visual focus indicators on links, buttons, form elements, and other focusable items. Enhancements can include a different background color, different font color, outline, or border.
 
