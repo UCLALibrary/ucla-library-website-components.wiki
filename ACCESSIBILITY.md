@@ -174,3 +174,26 @@ Although not typically required for minimum compliance with guidelines, users wi
 
 ## Summary and Checklist
 https://dequeuniversity.com/class/semantic-structure-wcag-2.2/summary
+
+
+# External Links
+
+A link to an external site **may** indicate that it leads to an external site.
+
+It can be helpful for users to know when a link will take them away from the current website to a different website. Including a text indication (e.g., **"link leads to an external site"**) or an icon with equivalent alt text are two of the most common ways to indicate this. Ensure the indication is available to both sighted users and blind screen reader users.
+
+## Good Example: Text indication that the link goes to an external site
+
+The link in this example includes a text note at the end of the link indicating that it leads to an external site.
+
+```html
+<p><a href="http://www.google.com/">Google (link leads to an external site)</a></p>
+```
+
+## Bad Example: No indication that the link goes to an external site
+
+Although the link leads to an external site, there is no clear indication that it does.
+
+```html
+<p><a href="http://www.google.com/">Google</a></p>
+```
